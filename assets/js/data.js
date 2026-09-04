@@ -19,9 +19,9 @@ const projectData = [
             bg: "Illustrator · Photoshop · Blender",
         },
         image: [
-                "assets/img/portfolio/portfolio-26.jpg",
-                "assets/img/portfolio/portfolio-27.jpg"
-            ],
+            "assets/img/portfolio/portfolio-26.jpg",
+            "assets/img/portfolio/portfolio-27.jpg"
+        ],
 
         problem: {
             en: "Transitioning a digital-first brand into a physical medium without losing the intricate details of the digital identity. The challenge was to design a 3D object that felt premium and tangible while maintaining the specific geometric precision of the yAxis logo and mascot for physical engraving.",
@@ -40,6 +40,53 @@ const projectData = [
             bg: "Успешно бе произведена лимитирана серия физически монети, които послужиха като основен трофей за състезанието. Дизайнът беше похвален от общността заради своята „фигитална“ (phygital) привлекателност, засилвайки лоялността към марката чрез предоставяне на ценен и осезаем спомен на победителите."
         }
     },
+
+    {
+        id: 2,
+        createdAt: "2026-04-21",
+        title: {
+            en: "Laminate Flooring Packaging Design",
+            bg: "Дизайн на опаковка за ламиниран паркет"
+        },
+        description: {
+            en: "A complete packaging design created for a premium laminate flooring product line. The project focused on balancing strong shelf presence with clear product communication, multilingual information, installation guidance, and realistic interior photography. The final packaging combines branding, functionality, and print-ready production standards into a cohesive retail solution.",
+            bg: "Цялостен дизайн на опаковка за премиум серия ламиниран паркет. Проектът беше насочен към съчетаване на силно визуално присъствие на рафта с ясно представяне на продуктовата информация, многоезично съдържание, инструкции за монтаж и реалистична интериорна фотография. Крайният резултат обединява брандинг, функционалност и готовност за печат в цялостно търговско решение."
+        },
+        category: {
+            en: "Packaging Design · Print Design",
+            bg: "Packaging Design · Print Design"
+        },
+        tools: {
+            en: "Illustrator · Photoshop",
+            bg: "Illustrator · Photoshop"
+        },
+        image: [
+            "assets/img/portfolio/portfolio-53.jpg",
+            "assets/img/portfolio/portfolio-54.jpg",
+            "assets/img/portfolio/portfolio-55.jpg",
+        ],
+
+        problem: {
+            en: "The packaging needed to communicate a large amount of technical and multilingual information while remaining visually appealing and easy to navigate for customers. It also had to accurately represent the flooring texture and meet production requirements for large-format packaging printing.",
+            bg: "Опаковката трябваше да представя голямо количество техническа и многоезична информация, като същевременно остане визуално привлекателна и лесна за възприемане от клиентите. Освен това беше необходимо реалистично представяне на текстурата на паркета и спазване на всички изисквания за широкоформатен печат."
+        },
+
+        role: {
+            en: "I was responsible for the complete packaging design, including the visual identity, layout structure, icon system, typography, product photography integration, multilingual content organization, and final print-ready artwork.",
+            bg: "Бях отговорен за цялостния дизайн на опаковката, включително визуалната идентичност, композицията, системата от икони, типографията, интеграцията на продуктовата фотография, организацията на многоезичното съдържание и финалната подготовка за печат."
+        },
+
+        process: {
+            en: "The design process started with creating the dieline layout and organizing the information hierarchy in Illustrator. Product renders and lifestyle imagery were refined in Photoshop to showcase the flooring in realistic interior environments. Icons and technical specifications were carefully aligned to improve readability while maintaining a clean, modern appearance suitable for retail shelves.",
+            bg: "Процесът започна със създаване на щанцата и изграждане на информационната йерархия в Illustrator. Продуктовите изображения и интериорните визуализации бяха обработени в Photoshop, за да представят настилката в реалистична домашна среда. Иконите и техническите спецификации бяха внимателно организирани с цел по-добра четимост и модерен външен вид, подходящ за търговската мрежа."
+        },
+
+        outcome: {
+            en: "The final packaging successfully delivered a premium retail presentation while clearly communicating all essential product specifications and installation instructions. The design improved product visibility on store shelves and provided customers with an informative, easy-to-understand packaging experience.",
+            bg: "Крайната опаковка осигури премиум визия в търговската среда, като същевременно представя ясно всички основни продуктови характеристики и инструкции за монтаж. Дизайнът подобри разпознаваемостта на продукта на рафта и предостави на клиентите лесна за разбиране и информативна опаковка."
+        }
+    },
+    /*
     {
         id: 2,
         createdAt: "2026-04-22",
@@ -78,6 +125,8 @@ const projectData = [
             bg: "Кампанията доведе до хомогенна визуална идентичност във всички дигитални точки на контакт. Рекламите постигнаха по-висок процент на кликаемост (CTR) в сравнение с предишни кампании, като успешно генерираха повече запитвания за персонализираните решения на DynaDome."
         }
     },
+
+    */
 
     {
         id: 3,
@@ -135,7 +184,15 @@ const projectData = [
             en: "Photoshop",
             bg: "Photoshop"
         },
-        image: "assets/img/portfolio/portfolio-48.jpg",
+        image: [
+            "assets/img/portfolio/portfolio-51.jpg",
+            "assets/img/portfolio/portfolio-52.jpg",
+            "assets/img/portfolio/portfolio-48.jpg",
+            "assets/img/portfolio/portfolio-47.jpg",
+            "assets/img/portfolio/portfolio-49.jpg",
+            "assets/img/portfolio/portfolio-23.jpg",
+            "assets/img/portfolio/portfolio-40.jpg"
+        ],
 
         problem: {
             en: "Online academic programs often struggle with information overload in social media feeds. The challenge was to distill complex degree requirements and benefits into a split-second visual hook that felt prestigious enough for a Master's degree while being scroll-stopping on platforms like Instagram and LinkedIn.",
@@ -155,6 +212,7 @@ const projectData = [
         }
     },
 
+    /*
     {
         id: 5,
         title: {
@@ -191,6 +249,7 @@ const projectData = [
             bg: "Създадох хомогенна многоканална кампания, която повиши разпознаваемостта на бранда и предостави на клиента богата библиотека от активи както за физически обекти, така и за дигитална реклама."
         }
     },
+    */
 
     {
         id: 6,
@@ -230,6 +289,7 @@ const projectData = [
         }
     },
 
+    /*
     {
         id: 7,
         title: {
@@ -267,6 +327,7 @@ const projectData = [
             bg: "Разработих мащабируема система от шаблони, която подобри скоростта на производство на съдържание за клиента и доведе до по-висок брой запазвания и споделяния на образователните инфографики."
         }
     },
+    */
 
     {
         id: 8,
@@ -383,41 +444,68 @@ const projectData = [
     },
 
     {
-        id: 11,
+        id: 31,
         title: {
-            en: "Abschlussarbeit formatieren in 5 Schritten",
-            bg: "Форматиране на дипломна работа в 5 стъпки"
+            en: "Thesis.me Educational Series | Motion Graphics Collection",
+            bg: "Образователна поредица Thesis.me | Колекция Моушън графики"
         },
         description: {
-            en: "A dynamic motion graphics project created for educational content. I designed and animated a high-impact video thumbnail and sequence that breaks down academic formatting into five clear, actionable steps. The project utilizes bold typography and a vibrant color palette to capture attention and improve information retention for students navigating thesis preparation.",
-            bg: "Динамичен моушън графичен проект, създаден за образователно съдържание. Проектирах и анимирах въздействащо видео заглавие (thumbnail) и последователност, които разделят академичното форматиране на пет ясни и изпълними стъпки. Проектът използва смела типография и ярка цветова палитра, за да привлече вниманието и да подобри задържането на информация от студентите."
+            en: "A collection of educational motion graphics created for Thesis.me, designed to simplify complex academic writing and thesis preparation. The videos transform challenging university topics into engaging, easy-to-follow visual guides through clean animation, bold typography, and structured storytelling.",
+            bg: "Колекция от образователни моушън графики, създадени за Thesis.me, с цел да опростят сложните процеси около академичното писане и подготовката на дипломни работи. Видеата превръщат трудните университетски теми в ангажиращи и лесни за проследяване визуални ръководства чрез изчистена анимация, смела типография и структурирано разказване."
         },
         category: {
-            en: "Motion",
-            bg: "Моушън"
+            en: "Motion Graphics / Education",
+            bg: "Моушън графика / Образование"
         },
         tools: {
-            en: "After Effects",
-            bg: "After Effects"
+            en: "Adobe After Effects, Adobe Photoshop, Premiere Pro",
+            bg: "Adobe After Effects, Adobe Photoshop, Premiere Pro"
         },
-        image: "assets/img/portfolio/portfolio-44.jpg",
-        video: "https://youtu.be/tIrENUfeJE4?si=4SunTIEcJiz7KHAE",
-
+        image: [
+            "assets/img/portfolio/portfolio-44.jpg",
+            "assets/img/portfolio/portfolio-56.jpg",
+            "assets/img/portfolio/portfolio-57.jpg",
+            "assets/img/portfolio/portfolio-58.jpg"
+        ],
+        videos_title: [
+            {
+                en: "Formatting a Thesis in 5 Steps",
+                bg: "Форматиране на дипломна работа в 5 стъпки"
+            },
+            {
+                en: "The ins and outs of narrative interviews – At a glance",
+                bg: "Въведение в наративните интервюта – накратко"
+            },
+            {
+                en: "Qualitative content analysis – All basics at a glance",
+                bg: "Качествен анализ на съдържание – всички основи накратко"
+            },
+            {
+                en: "Top case study for your empirical thesis – 5 steps to success",
+                bg: "Топ казус за вашата емпирична дипломна работа – 5 стъпки към успеха"
+            }
+        ],
+        videos: [
+            "https://youtu.be/tIrENUfeJE4?si=4SunTIEcJiz7KHAE",
+            "https://youtu.be/PK0N-uzitd0?si=58HCqNeTHyz9gg5I",
+            "https://youtu.be/9tUJZwTYP6c?si=MTboo-7G0cf5PPwQ",
+            "https://youtu.be/RGIUl_gKAGg?si=7KtABvXtWWeIFUcO"
+        ],
         problem: {
-            en: "Students often feel overwhelmed by the technicalities of thesis formatting, leading to a high demand for guidance but low engagement with long-form text tutorials.",
-            bg: "Студентите често се чувстват претоварени от техническите подробности при форматирането на дипломни работи, което води до голямо търсене на насоки, но ниска ангажираност с дълги текстови уроци."
+            en: "University students often struggle with academic writing, formatting standards, and citation rules. Traditional text-based resources can be overwhelming, making it difficult to quickly understand and apply essential concepts.",
+            bg: "Студентите често изпитват затруднения с академичното писане, правилата за форматиране и цитиране. Традиционните текстови ръководства често са претоварващи, което затруднява бързото разбиране и прилагане на основните принципи."
         },
         role: {
-            en: "Motion Designer & Animator",
-            bg: "Моушън дизайнер и аниматор"
+            en: "Motion Designer, Illustrator & Animator",
+            bg: "Моушън дизайнер, илюстратор и аниматор"
         },
         process: {
-            en: "I storyboarded a five-part sequence that prioritized visual hierarchy, using After Effects to create smooth transitions and kinetic typography that syncs with the instructional flow to keep the viewer focused.",
-            bg: "Създадох сториборд за последователност от пет части, която дава приоритет на визуалната йерархия. Използвах After Effects за създаване на плавни преходи и кинетична типография, която се синхронизира с инструктажа, за да задържи вниманието на зрителя."
+            en: "Developed a cohesive visual identity across the video series using kinetic typography, clean iconography, and modern motion design principles. Each animation was carefully structured to present information in small, digestible sections, helping students stay focused while improving comprehension and retention.",
+            bg: "Разработих единна визуална идентичност за цялата поредица чрез кинетична типография, изчистени икони и съвременни принципи на моушън дизайна. Всяка анимация беше структурирана така, че информацията да бъде представена на малки, лесни за възприемане части, което подпомага концентрацията и запаметяването."
         },
         outcome: {
-            en: "Produced a visually compelling guide that increased video click-through rates and received positive feedback for making a complex academic task feel approachable and manageable.",
-            bg: "Продуцирах визуално завладяващо ръководство, което повиши честотата на кликване върху видеото и получи положителна обратна връзка за това, че прави сложна академична задача да изглежда достъпна и лесна за управление."
+            en: "Created an engaging educational video library that improved the accessibility of academic topics, increased viewer engagement, and strengthened Thesis.me's visual brand through consistent, high-quality motion graphics.",
+            bg: "Създадох ангажираща библиотека от образователни видеа, която направи академичните теми по-достъпни, повиши ангажираността на аудиторията и затвърди визуалната идентичност на Thesis.me чрез последователен и качествен моушън дизайн."
         }
     },
 
@@ -535,6 +623,7 @@ const projectData = [
         }
     },
 
+    /*
     {
         id: 15,
         title: {
@@ -572,46 +661,70 @@ const projectData = [
             bg: "Доставих библиотека от уникални икони, които обединиха дигиталната екосистема на бранда, подобриха скоростта на навигация и осигуриха визуален актив, който конкурентите не могат да репликират."
         }
     },
-
+    */
     {
-        id: 16,
+        id: 32,
         title: {
-            en: "ISO-Qualitätsstandards an der ONSITES Graduate School – Interview mit Dr. Mathias Kunze",
-            bg: "ISO стандарти за качество в ONSITES Graduate School – интервю с д-р Матиас Кунце"
+            en: "ONSITES Graduate School | Educational Interview Series",
+            bg: "ONSITES Graduate School | Образователна интервю поредица"
         },
         description: {
-            en: "A comprehensive video production and motion graphics project featuring an interview on international quality standards. I designed the visual overlay system, title cards, and animated lower-thirds to enhance the educational value of the video. The project demonstrates the ability to blend professional video footage with engaging graphics for corporate training and branding.",
-            bg: "Проект за видео продукция и моушън графика, включващ интервю за международните стандарти за качество. Проектирах визуалната система от заглавни карти и анимирани надписи (lower-thirds) за подобряване на образователната стойност. Проектът съчетава професионални кадри с ангажираща графика. Линк към видеото - https://www.youtube.com/watch?v=tIrENUfeJE4"
+            en: "A motion graphics and video production series focused on academic interviews and research-based content for ONSITES Graduate School. The project enhances traditional interview formats with structured visual systems, animated overlays, and educational callouts to improve clarity and engagement when presenting complex academic topics.",
+            bg: "Поредица от видео продукция и моушън графика, фокусирана върху академични интервюта и изследователско съдържание за ONSITES Graduate School. Проектът обогатява традиционния интервю формат чрез структурирани визуални системи, анимирани елементи и образователни акценти за по-добра яснота и ангажираност."
         },
         category: {
-            en: "Motion",
-            bg: "Моушън"
+            en: "Motion Graphics / Education / Video Production",
+            bg: "Моушън графика / Образование / Видео продукция"
         },
         tools: {
-            en: "After Effects · Photoshop",
-            bg: "After Effects · Photoshop"
+            en: "After Effects · Photoshop · Premiere Pro",
+            bg: "After Effects · Photoshop · Premiere Pro"
         },
-        image: "assets/img/portfolio/portfolio-18.jpg",
-        video: "https://www.youtube.com/watch?v=LmEbu5RVQNU",
+        image: [
+            "assets/img/portfolio/portfolio-18.jpg",
+            "assets/img/portfolio/portfolio-19.jpg",
+            "assets/img/portfolio/portfolio-59.jpg",
 
+        ],
+        videos_title: [
+            {
+                en: "ISO Quality Standards at ONSITES Graduate School – Interview with Dr. Mathias Kunze",
+                bg: "ISO стандарти за качество в ONSITES Graduate School – интервю с д-р Матиас Кунце"
+            },
+            {
+                en: "Berufsbegleitend studieren & promovieren: Sechs Studierende im Interview",
+                bg: "Обучение и докторантура по време на работа: Интервю с шестима студенти"
+            },
+            {
+                en: "Promotion berufsbegleitend in Grünen Energien: Interdisziplinär mit smarten KI-Tools",
+                bg: "Професионална докторантура в областта на зелената енергия: Интердисциплинарен подход с интелигентни AI инструменти"
+            },
+        ],
+
+        videos: [
+            "https://www.youtube.com/watch?v=LmEbu5RVQNU",
+            "https://youtu.be/DKqo4LcWsQY?si=BYwXwtZh6aKrvBK_&t=2",
+            "https://youtu.be/XiX8SePmuQk?si=ZsiFZqZMKLsjLphZ",
+        ],
         problem: {
-            en: "Academic interviews on technical subjects like ISO standards can often feel static and dry, making it difficult for the audience to stay engaged or retain key technical information.",
-            bg: "Академичните интервюта по технически теми като ISO стандартите често могат да изглеждат статични и сухи, което затруднява аудиторията да остане ангажирана или да запомни ключова техническа информация."
+            en: "Academic interview content on technical and institutional topics often lacks visual structure, making it difficult for viewers to follow key points and retain complex information.",
+            bg: "Академичното интервю съдържание по технически и институционални теми често няма визуална структура, което затруднява зрителите да следват ключовите моменти и да запомнят сложна информация."
         },
         role: {
-            en: "Motion Graphics Designer & Video Editor",
-            bg: "Моушън графичен дизайнер и видео редактор"
+            en: "Motion Graphics Designer, Video Editor & Visual System Designer",
+            bg: "Моушън графичен дизайнер, видео редактор и дизайнер на визуални системи"
         },
         process: {
-            en: "I developed a 'visual anchor' system using animated lower-thirds and sidebar callouts to highlight key terms mentioned in the interview. I color-graded the footage for a professional look and used After Effects to create smooth, non-intrusive transitions that maintain the video's authoritative tone.",
-            bg: "Разработих система от „визуални котви“, използвайки анимирани надписи и странични карета, за да подчертая ключовите термини. Извърших цветокорекция за професионален вид и използвах After Effects за плавни преходи, запазващи сериозния тон на видеото."
+            en: "Developed a unified visual framework for interview-based educational videos, including animated lower-thirds, callouts, and structured information overlays. Each element was designed to reinforce spoken content without distracting from the interview flow, ensuring clarity and professional presentation.",
+            bg: "Разработих единна визуална рамка за интервю-базирани образователни видеа, включваща анимирани надписи, акценти и структурирани информационни елементи. Всеки компонент е проектиран да подкрепя изказаното съдържание без да разсейва, осигурявайки яснота и професионално представяне."
         },
         outcome: {
-            en: "Created a high-quality educational asset that simplified complex compliance topics, leading to a significant increase in course completion rates and positive student feedback regarding the video's clarity.",
-            bg: "Създадох висококачествен образователен актив, който опрости сложни технически теми, водейки до значително увеличение на процента завършени курсове и положителна обратна връзка от студентите."
+            en: "Delivered a scalable educational video system that improved comprehension of complex academic topics, increased viewer retention, and strengthened the visual identity of ONSITES Graduate School content.",
+            bg: "Създадох мащабируема система за образователни видеа, която подобри разбирането на сложни академични теми, увеличи задържането на зрителите и засили визуалната идентичност на съдържанието на ONSITES Graduate School."
         }
     },
 
+    /*
     {
         id: 17,
         title: {
@@ -687,46 +800,7 @@ const projectData = [
             bg: "Кампанията постигна рекордна ангажираност в социалните медии, като успешно улови вълнението на пазара и затвърди репутацията на клиента за предоставяне на най-завладяващите новини в сектора."
         }
     },
-
-    {
-        id: 19,
-        title: {
-            en: "Berufsbegleitend studieren & promovieren: Sechs Studierende im Interview",
-            bg: "Обучение и докторантура по време на работа: Интервю с шестима студенти"
-        },
-        description: {
-            en: "A professional video production and editing project for the ONSITES Graduate School. This work involved capturing and editing a series of interviews with six students, focusing on the challenges and successes of balancing a career with doctoral studies. I managed the motion graphics, including lower-thirds and transitions, to ensure a cohesive and high-quality educational presentation.",
-            bg: "Професионален проект за видео продукция и монтаж за ONSITES Graduate School. Работата включваше заснемане и редактиране на серия от интервюта с шестима студенти, фокусирайки се върху предизвикателствата и успехите при балансирането на кариера с докторантура. Управлявах моушън графиката, включително надписите (lower-thirds) и преходите."
-        },
-        category: {
-            en: "Motion",
-            bg: "Моушън"
-        },
-        tools: {
-            en: "After Effects · Photoshop",
-            bg: "After Effects · Photoshop"
-        },
-        image: "assets/img/portfolio/portfolio-19.jpg",
-        video: "https://youtu.be/DKqo4LcWsQY?si=BYwXwtZh6aKrvBK_&t=2",
-
-        problem: {
-            en: "Managing a series of six different interviews required a way to maintain visual interest and brand consistency while ensuring the unique personal narrative of each student remained the focus.",
-            bg: "Управлението на серия от шест различни интервюта изискваше начин за поддържане на визуален интерес и консистентност на бранда, като същевременно се гарантира, че личната история на всеки студент остава на фокус."
-        },
-        role: {
-            en: "Video Editor & Motion Designer",
-            bg: "Видео редактор и моушън дизайнер"
-        },
-        process: {
-            en: "I created a modular editing workflow that utilized a consistent color grade and a custom-built motion graphics template for the names and titles. I carefully paced the cuts to balance 'talking head' footage with informative overlays, ensuring the 5-step advice structure was clear to the viewer.",
-            bg: "Създадох модулен работен процес за монтаж, който използва консистентна цветова корекция и персонализиран шаблон за моушън графика за имената и заглавията. Балансирах кадрите с говорещи хора и информационните слоеве, за да бъде структурата на съветите ясна за зрителя."
-        },
-        outcome: {
-            en: "Produced a highly relatable and professional testimonial video that served as a key recruitment tool for the Graduate School, effectively humanizing the academic brand and increasing program inquiries.",
-            bg: "Продуцирах професионално видео с отзиви, което послужи като ключов инструмент за набиране на студенти, хуманизирайки академичния бранд и увеличавайки запитванията за програмата."
-        }
-    },
-
+    */
     {
         id: 20,
         title: {
@@ -881,8 +955,7 @@ const projectData = [
         }
     },
 
-    
-
+    /*
     {
         id: 24,
         title: {
@@ -920,6 +993,8 @@ const projectData = [
             bg: "Доставих високопродуктивен набор от визуални инструменти, който повиши честотата на кликване и осигури енергично присъствие на бранда в социалните канали."
         }
     },
+
+    */
 
     {
         id: 27,
@@ -980,32 +1055,32 @@ const projectData = [
         },
         image: [
             "assets/img/portfolio/portfolio-27.jpg",
-            "assets/img/portfolio/portfolio-11.jpg",    
+            "assets/img/portfolio/portfolio-11.jpg",
             "assets/img/portfolio/portfolio-12.jpg",
             "assets/img/portfolio/portfolio-28.jpg",
             "assets/img/portfolio/portfolio-29.jpg",
         ],
         // Array of all video URLs for the group
         videos_title: [
-            { 
-                en: "Me and My Health - Environment, 1st Grade", 
-                bg: "Аз и моето здраве - Околен свят 1 клас" 
+            {
+                en: "Me and My Health - Environment, 1st Grade",
+                bg: "Аз и моето здраве - Околен свят 1 клас"
             },
-            { 
-                en: "Apostles of Freedom - Man and Society, 3rd Grade", 
-                bg: "Апостоли на свободата - Човекът и обществото 3 клас" 
+            {
+                en: "Apostles of Freedom - Man and Society, 3rd Grade",
+                bg: "Апостоли на свободата - Човекът и обществото 3 клас"
             },
-            { 
-                en: "The Beginning of Human History - Bulgarian Language, 5th Grade", 
-                bg: "Начало на човешката история - Български език 5 клас" 
+            {
+                en: "The Beginning of Human History - Bulgarian Language, 5th Grade",
+                bg: "Начало на човешката история - Български език 5 клас"
             },
-            { 
-                en: "Protecting Water from Pollution - Man and Nature, 4th Grade", 
-                bg: "Опазване на водата от замърсяване - Човекът и природата 4 клас" 
+            {
+                en: "Protecting Water from Pollution - Man and Nature, 4th Grade",
+                bg: "Опазване на водата от замърсяване - Човекът и природата 4 клас"
             },
-            { 
-                en: "Me and My Health - Environment, 1st Grade", 
-                bg: "Аз и моето здраве - Околен свят 1 клас" 
+            {
+                en: "Me and My Health - Environment, 1st Grade",
+                bg: "Аз и моето здраве - Околен свят 1 клас"
             }
         ],
         videos: [
@@ -1052,11 +1127,11 @@ const projectData = [
             bg: "After Effects · Illustrator · Photoshop"
         },
         image: [
-                "assets/img/portfolio/Cardano.gif",
-                "assets/img/portfolio/Chainlink.gif",
-                "assets/img/portfolio/portfolio-8.gif",
-                "assets/img/portfolio/portfolio-6.gif",
-            ],
+            "assets/img/portfolio/Cardano.gif",
+            "assets/img/portfolio/Chainlink.gif",
+            "assets/img/portfolio/portfolio-8.gif",
+            "assets/img/portfolio/portfolio-6.gif",
+        ],
 
         problem: {
             en: "The challenge was to translate abstract blockchain concepts into tangible, high-value visual assets that feel like physical 'rare' collectibles in a digital space.",
@@ -1115,7 +1190,7 @@ const projectData = [
         }
     },
 
-    
+
 
     /*
     {
@@ -1310,7 +1385,7 @@ const projectData = [
         }
     },
 
-
+    /*
     {
         id: 40,
         createdAt: "2026-04-23",
@@ -1388,6 +1463,8 @@ const projectData = [
             bg: "Крайният резултат е професионална и енергична реклама, която ефективно комуникира стойността на продукта. Визията успешно свързва техническите спецификации с практическото им приложение, което я прави идеална за дигитален маркетинг."
         }
     },
+
+    */
 ];
 
 const categoryMap = {
